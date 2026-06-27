@@ -1,0 +1,6 @@
+{
+  "name": "VietBad CMS",
+  "description": "Hệ thống quản trị cửa hàng cầu lông VietBad - Quản lý sản phẩm, đơn hàng, danh mục, khách hàng, khuyến mãi, trang chủ và báo cáo doanh thu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
